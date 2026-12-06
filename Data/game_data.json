@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "source": "Unity 迁移数据与《望海平》策划案",
+  "units": [
+    {
+      "id": 1,
+      "key": "Militia",
+      "displayScale": 1.18,
+      "name": "民兵",
+      "faction": "player",
+      "terrain": "any",
+      "attackType": "melee",
+      "cost": 6,
+      "health": 75,
+      "damage": 8,
+      "moveSpeedPxPerSecond": 440,
+      "attackRangePx": 1000,
+      "attackIntervalSeconds": 1.0,
+      "specialMechanic": "",
+      "placeholderTexture": "res://Art/Player.png"
+    },
+    {
+      "id": 2,
+      "key": "Spearman",
+      "displayScale": 1.02,
+      "name": "长枪兵",
+      "faction": "player",
+      "terrain": "any",
+      "attackType": "melee",
+      "cost": 12,
+      "health": 110,
+      "damage": 16,
+      "moveSpeedPxPerSecond": 380,
+      "attackRangePx": 2600,
+      "attackIntervalSeconds": 2.0,
+      "specialMechanic": "长柄拒马：对近战单位伤害 +25%；被 500px 内贴脸攻击时承伤 +10%。",
+      "placeholderTexture": "res://Art/Player.png"
+    },
+    {
+      "id": 3,
+      "key": "Archer",
+      "displayScale": 1.15,
+      "name": "弓箭手",
+      "faction": "player",
+      "terrain": "any",
+      "attackType": "ranged",
+      "cost": 10,
+      "health": 65,
+      "damage": 10,
+      "moveSpeedPxPerSecond": 400,
+      "attackRangePx": 6400,
+      "attackIntervalSeconds": 2.0,
+      "specialMechanic": "远程脆皮：受到近战攻击时承伤 +30%。",
+      "placeholderTexture": "res://Art/Player.png"
+    },
+    {
+      "id": 4,
+      "key": "Crossbowman",
+      "displayScale": 1.16,
+      "name": "弩手",
+      "faction": "player",
+      "terrain": "dock",
+      "attackType": "ranged",
+      "cost": 15,
+      "health": 80,
+      "damage": 25,
+      "moveSpeedPxPerSecond": 360,
+      "attackRangePx": 5200,
+      "attackIntervalSeconds": 1.0,
+      "specialMechanic": "命中附加 2 秒破甲，目标承伤 +25%。",
+      "placeholderTexture": "res://Art/Player.png"
+    },
+    {
+      "id": 5,
+      "key": "LightCavalry",
+      "displayScale": 1.12,
+      "name": "轻骑兵",
+      "faction": "player",
+      "terrain": "plain",
+      "attackType": "melee",
+      "cost": 18,
+      "health": 100,
+      "damage": 18,
+      "moveSpeedPxPerSecond": 640,
+      "attackRangePx": 1200,
+      "attackIntervalSeconds": 2.0,
+      "specialMechanic": "移动 1500px 后首次攻击伤害 ×2，击退 150px 并眩晕 3 秒。",
+      "placeholderTexture": "res://Art/Player.png"
+    },
+    {
+      "id": 6,
+      "key": "Musketeer",
+      "displayScale": 1.17,
+      "name": "火铳手",
+      "faction": "player",
+      "terrain": "mountain",
+      "attackType": "ranged",
+      "cost": 16,
+      "health": 55,
+      "damage": 28,
+      "moveSpeedPxPerSecond": 340,
+      "attackRangePx": 5800,
+      "attackIntervalSeconds": 3.0,
+      "specialMechanic": "山地射程额外 +800px；命中对 300px 内的其他敌兵造成 8 点溅射伤害。",
+      "placeholderTexture": "res://Art/Player.png"
+    },
+    {
+      "id": 7,
+      "key": "ShieldAxeman",
+      "displayScale": 0.95,
+      "name": "盾斧兵",
+      "faction": "player",
+      "terrain": "river",
+      "attackType": "melee",
+      "cost": 14,
+      "health": 150,
+      "damage": 8,
+      "moveSpeedPxPerSecond": 320,
+      "attackRangePx": 1000,
+      "attackIntervalSeconds": 2.0,
+      "specialMechanic": "水域固守：承伤 -15%；20% 概率免除一次远程伤害；攻击附带破甲。",
+      "placeholderTexture": "res://Art/Player.png"
+    },
+    {
+      "id": 8,
+      "key": "Bandit",
+      "name": "流寇",
+      "faction": "enemy",
+      "terrain": "any",
+      "attackType": "melee",
+      "cost": 8,
+      "health": 60,
+      "damage": 6,
+      "moveSpeedPxPerSecond": 460,
+      "attackRangePx": 1000,
+      "attackIntervalSeconds": 1.0,
+      "specialMechanic": "",
+      "placeholderTexture": "res://Art/Enemy.png"
+    },
+    {
+      "id": 9,
+      "key": "RaiderArcher",
+      "name": "倭寇弓手",
+      "faction": "enemy",
+      "terrain": "any",
+      "attackType": "ranged",
+      "cost": 11,
+      "health": 60,
+      "damage": 8,
+      "moveSpeedPxPerSecond": 420,
+      "attackRangePx": 6200,
+      "attackIntervalSeconds": 2.0,
+      "specialMechanic": "",
+      "placeholderTexture": "res://Art/Enemy.png"
+    },
+    {
+      "id": 14,
+      "key": "RaiderWarrior",
+      "name": "倭刀武士",
+      "faction": "enemy",
+      "terrain": "any",
+      "attackType": "melee",
+      "cost": 12,
+      "health": 70,
+      "damage": 16,
+      "moveSpeedPxPerSecond": 420,
+      "attackRangePx": 1000,
+      "attackIntervalSeconds": 2.0,
+      "specialMechanic": "",
+      "placeholderTexture": "res://Art/Enemy.png"
+    },
+    {
+      "id": 10,
+      "key": "AxeRaider",
+      "name": "刀斧手",
+      "faction": "enemy",
+      "terrain": "dock",
+      "attackType": "melee",
+      "cost": 15,
+      "health": 80,
+      "damage": 20,
+      "moveSpeedPxPerSecond": 520,
+      "attackRangePx": 1100,
+      "attackIntervalSeconds": 1.0,
+      "specialMechanic": "破盾突击：移速 +20%。",
+      "placeholderTexture": "res://Art/Enemy.png"
+    },
+    {
+      "id": 11,
+      "key": "StaffFighter",
+      "name": "长棍手",
+      "faction": "enemy",
+      "terrain": "plain",
+      "attackType": "melee",
+      "cost": 14,
+      "health": 90,
+      "damage": 15,
+      "moveSpeedPxPerSecond": 500,
+      "attackRangePx": 2200,
+      "attackIntervalSeconds": 2.0,
+      "specialMechanic": "命中击退 150px，并附加 3 秒眩晕和 2 秒破甲。",
+      "placeholderTexture": "res://Art/Enemy.png"
+    },
+    {
+      "id": 12,
+      "key": "NinjaAssassin",
+      "name": "忍者刺客",
+      "faction": "enemy",
+      "terrain": "mountain",
+      "attackType": "melee",
+      "cost": 17,
+      "health": 50,
+      "damage": 40,
+      "moveSpeedPxPerSecond": 600,
+      "attackRangePx": 1000,
+      "attackIntervalSeconds": 1.0,
+      "specialMechanic": "山地隐匿：隐身，首次攻击后解除。",
+      "placeholderTexture": "res://Art/Enemy.png"
+    },
+    {
+      "id": 13,
+      "key": "HeavyArmoredSoldier",
+      "name": "重甲甲兵",
+      "faction": "enemy",
+      "terrain": "river",
+      "attackType": "melee",
+      "cost": 16,
+      "health": 220,
+      "damage": 15,
+      "moveSpeedPxPerSecond": 300,
+      "attackRangePx": 1000,
+      "attackIntervalSeconds": 2.0,
+      "specialMechanic": "水域重甲：远程伤害减免 35%，破甲后效果解除。",
+      "placeholderTexture": "res://Art/Enemy.png"
+    }
+  ],
+  "stages": [
+    {
+      "key": "dock",
+      "name": "码头",
+      "playerUnitIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "enemyUnitIds": [
+        8,
+        9,
+        10,
+        14
+      ],
+      "groundRgb": [
+        0.52,
+        0.55,
+        0.5
+      ],
+      "skyRgb": [
+        0.69,
+        0.8,
+        0.84
+      ]
+    },
+    {
+      "key": "plain",
+      "name": "平原",
+      "playerUnitIds": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "enemyUnitIds": [
+        8,
+        9,
+        11,
+        14
+      ],
+      "groundRgb": [
+        0.43,
+        0.57,
+        0.35
+      ],
+      "skyRgb": [
+        0.76,
+        0.86,
+        0.77
+      ]
+    },
+    {
+      "key": "mountain",
+      "name": "山地",
+      "playerUnitIds": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "enemyUnitIds": [
+        8,
+        9,
+        12,
+        14
+      ],
+      "groundRgb": [
+        0.46,
+        0.46,
+        0.47
+      ],
+      "skyRgb": [
+        0.72,
+        0.76,
+        0.81
+      ]
+    },
+    {
+      "key": "river",
+      "name": "河流",
+      "playerUnitIds": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "enemyUnitIds": [
+        8,
+        9,
+        13,
+        14
+      ],
+      "groundRgb": [
+        0.35,
+        0.53,
+        0.57
+      ],
+      "skyRgb": [
+        0.69,
+        0.81,
+        0.86
+      ]
+    }
+  ],
+  "battlefield": {
+    "pixelsPerWorldUnit": 100,
+    "lengthPx": 32000,
+    "depthPx": 6400,
+    "fortressSpacingPx": 28000,
+    "playerSpawnOffsetPx": 3200,
+    "unitVisualPx": [
+      960,
+      960
+    ],
+    "unitColliderPx": [
+      480,
+      480
+    ],
+    "fortressVisualPx": [
+      2560,
+      3200
+    ],
+    "fortressColliderPx": [
+      1600,
+      2400
+    ],
+    "firstObjectiveXPx": -5333.333333333333,
+    "secondObjectiveXPx": 5333.333333333333
+  },
+  "fortress": {
+    "health": 1200,
+    "attackRangePx": 5600,
+    "damage": 18,
+    "attackIntervalSeconds": 1,
+    "playerControllable": false,
+    "armorBreakable": false,
+    "automaticCounterattack": true
+  },
+  "cost": {
+    "initial": 0,
+    "totalSupply": 120,
+    "secondsPerPoint": 0.3,
+    "resetEachRound": true,
+    "startsInBattleOnly": true
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "goal": "eliminate_all_enemies",
+      "defenderX": -5333.333333333333
+    },
+    {
+      "number": 2,
+      "goal": "destroy_objective",
+      "objectiveHealth": 800,
+      "objectiveX": -5333.333333333333
+    },
+    {
+      "number": 3,
+      "goal": "destroy_objective",
+      "objectiveHealth": 1000,
+      "objectiveX": 5333.333333333333
+    },
+    {
+      "number": 4,
+      "goal": "destroy_enemy_fortress",
+      "objectiveHealth": 1200,
+      "objectiveX": 14000
+    }
+  ],
+  "roundTransition": {
+    "playerSoldiersPersist": true,
+    "enemySoldiersRemoved": true,
+    "playerSoldiersResetToDefense": true,
+    "townPhaseAfterRounds": [
+      1,
+      2,
+      3
+    ],
+    "townPhaseTimeLimitSeconds": null,
+    "rewardMoneyPerRound": 70,
+    "rewardMoneyPerKill": 0
+  },
+  "difficulty": {
+    "names": {
+      "easy": "简单",
+      "advanced": "进阶",
+      "hard": "困难"
+    },
+    "default": "advanced",
+    "roleUnitIds": {
+      "bandit": 8,
+      "archer": 9,
+      "special": "stage.enemyUnitIds[2]",
+      "warrior": 14
+    },
+    "round1EnemiesGuard": false,
+    "round1PulsesPerRole": 3,
+    "waves": {
+      "easy": {
+        "round1": {
+          "bandit": [
+            {
+              "timeSeconds": 80,
+              "count": 3
+            },
+            {
+              "timeSeconds": 105,
+              "count": 4
+            },
+            {
+              "timeSeconds": 130,
+              "count": 5
+            }
+          ],
+          "archer": [
+            {
+              "timeSeconds": 60,
+              "count": 2
+            },
+            {
+              "timeSeconds": 85,
+              "count": 2
+            },
+            {
+              "timeSeconds": 105,
+              "count": 3
+            }
+          ]
+        },
+        "rounds2to4": {
+          "2": {
+            "bandit": {
+              "intervalSeconds": 7,
+              "batch": 1,
+              "attackThreshold": 4
+            },
+            "archer": {
+              "intervalSeconds": 14,
+              "batch": 1,
+              "attackThreshold": 2
+            }
+          },
+          "3": {
+            "bandit": {
+              "intervalSeconds": 6,
+              "batch": 1,
+              "attackThreshold": 6
+            },
+            "archer": {
+              "intervalSeconds": 12,
+              "batch": 1,
+              "attackThreshold": 3
+            },
+            "special": {
+              "intervalSeconds": 20,
+              "batch": 1,
+              "attackThreshold": 1
+            }
+          },
+          "4": {
+            "bandit": {
+              "intervalSeconds": 9,
+              "batch": 2,
+              "attackThreshold": 10
+            },
+            "archer": {
+              "intervalSeconds": 10,
+              "batch": 1,
+              "attackThreshold": 5
+            },
+            "special": {
+              "intervalSeconds": 16,
+              "batch": 1,
+              "attackThreshold": 2
+            }
+          }
+        }
+      },
+      "advanced": {
+        "round1": {
+          "bandit": [
+            {
+              "timeSeconds": 75,
+              "count": 4
+            },
+            {
+              "timeSeconds": 100,
+              "count": 4
+            },
+            {
+              "timeSeconds": 122,
+              "count": 5
+            }
+          ],
+          "archer": [
+            {
+              "timeSeconds": 52,
+              "count": 2
+            },
+            {
+              "timeSeconds": 78,
+              "count": 3
+            },
+            {
+              "timeSeconds": 98,
+              "count": 4
+            }
+          ]
+        },
+        "rounds2to4": {
+          "2": {
+            "bandit": {
+              "intervalSeconds": 5,
+              "batch": 1,
+              "attackThreshold": 5
+            },
+            "archer": {
+              "intervalSeconds": 11,
+              "batch": 1,
+              "attackThreshold": 3
+            }
+          },
+          "3": {
+            "bandit": {
+              "intervalSeconds": 5,
+              "batch": 1,
+              "attackThreshold": 8
+            },
+            "archer": {
+              "intervalSeconds": 10,
+              "batch": 1,
+              "attackThreshold": 4
+            },
+            "special": {
+              "intervalSeconds": 17,
+              "batch": 1,
+              "attackThreshold": 2
+            }
+          },
+          "4": {
+            "bandit": {
+              "intervalSeconds": 8,
+              "batch": 2,
+              "attackThreshold": 13
+            },
+            "archer": {
+              "intervalSeconds": 7,
+              "batch": 1,
+              "attackThreshold": 6
+            },
+            "special": {
+              "intervalSeconds": 14,
+              "batch": 1,
+              "attackThreshold": 3
+            }
+          }
+        }
+      },
+      "hard": {
+        "round1": {
+          "bandit": [
+            {
+              "timeSeconds": 70,
+              "count": 5
+            },
+            {
+              "timeSeconds": 95,
+              "count": 5
+            },
+            {
+              "timeSeconds": 115,
+              "count": 6
+            }
+          ],
+          "archer": [
+            {
+              "timeSeconds": 45,
+              "count": 3
+            },
+            {
+              "timeSeconds": 70,
+              "count": 4
+            },
+            {
+              "timeSeconds": 90,
+              "count": 4
+            }
+          ]
+        },
+        "rounds2to4": {
+          "2": {
+            "bandit": {
+              "intervalSeconds": 5,
+              "batch": 1,
+              "attackThreshold": 7
+            },
+            "archer": {
+              "intervalSeconds": 10,
+              "batch": 1,
+              "attackThreshold": 4
+            }
+          },
+          "3": {
+            "bandit": {
+              "intervalSeconds": 4,
+              "batch": 1,
+              "attackThreshold": 10
+            },
+            "archer": {
+              "intervalSeconds": 9,
+              "batch": 1,
+              "attackThreshold": 5
+            },
+            "special": {
+              "intervalSeconds": 15,
+              "batch": 1,
+              "attackThreshold": 3
+            }
+          },
+          "4": {
+            "bandit": {
+              "intervalSeconds": 7,
+              "batch": 2,
+              "attackThreshold": 17
+            },
+            "archer": {
+              "intervalSeconds": 6.5,
+              "batch": 1,
+              "attackThreshold": 8
+            },
+            "special": {
+              "intervalSeconds": 12,
+              "batch": 1,
+              "attackThreshold": 4
+            }
+          }
+        }
+      }
+    }
+  },
+  "terrainModifiers": {
+    "plainMoveSpeedMultiplier": 1.1,
+    "mountainRangedRangeMultiplier": 1.15,
+    "dockRangedDamageMultiplier": 1.15,
+    "riverIncomingRangedDamageMultiplier": 0.85
+  },
+  "town": {
+    "initialMoney": 50,
+    "buildingInitialLevel": 1,
+    "maxBuildingLevel": 3,
+    "buildings": [
+      {
+        "key": "barracks",
+        "name": "兵营",
+        "upgradeCosts": [
+          30,
+          50
+        ],
+        "soldierAttackMultipliers": [
+          1,
+          1.1,
+          1.25
+        ],
+        "soldierHealthMultipliers": [
+          1,
+          1.1,
+          1.25
+        ]
+      },
+      {
+        "key": "granary",
+        "name": "粮仓",
+        "upgradeCosts": [
+          35,
+          55
+        ],
+        "costRateMultipliers": [
+          1,
+          1.15,
+          1.3
+        ],
+        "supplyBonuses": [
+          0,
+          20,
+          50
+        ]
+      },
+      {
+        "key": "wall",
+        "name": "城墙",
+        "upgradeCosts": [
+          35,
+          55
+        ],
+        "fortressHealthMultipliers": [
+          1,
+          1.15,
+          1.35
+        ]
+      },
+      {
+        "key": "turret",
+        "name": "炮台",
+        "upgradeCosts": [
+          40,
+          60
+        ],
+        "damageMultipliers": [
+          1,
+          1.15,
+          1.3
+        ]
+      }
+    ],
+    "events": [
+      {
+        "key": "fishermen",
+        "first": {
+          "costMoney": 20,
+          "nextRoundInitialCost": 15
+        },
+        "second": {
+          "nextRoundExtraEnemies": 5
+        }
+      },
+      {
+        "key": "merchant",
+        "first": {
+          "costMoney": 30,
+          "permanentAttackMultiplierAdd": 0.05
+        },
+        "second": {}
+      },
+      {
+        "key": "rumor",
+        "first": {
+          "nextRoundSupplyPenalty": 30
+        },
+        "second": {
+          "nextRoundSpeedMultiplierAdd": -0.05
+        }
+      },
+      {
+        "key": "craftsman",
+        "first": {
+          "costMoney": 20,
+          "permanentTurretMultiplierAdd": 0.1
+        },
+        "second": {
+          "gainMoney": 20
+        }
+      }
+    ]
+  }
+}
